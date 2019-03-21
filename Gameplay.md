@@ -17,4 +17,4 @@ The player will select a grid co-ordinate on the opponent's board to 'fire' at. 
 The opponent (controlled by an AI) will perform the same action as the player during this turn, but the player will, again, not be able to see the opponent's grid.
 
 ##Win/Loss Conditions## 
-
+The game will end when either the player's ships are all sunk or the opponent's ships are all sunk. 
