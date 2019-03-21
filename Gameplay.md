@@ -1,6 +1,6 @@
 # Gameplay
 ## Gameplay Overview 
-Pew Pew Ship Extreme II Turbo 3D: Ultimate Gold Hardened Super Collection Edition Remastered Featuring Dante From The Devil May Cry Series is a turn based strategy game in which players will command a fleet and take turns firing shots at an opponent fleet with the goal being to sink all of the opponent's ships before they sink yours.
+Battleship is a turn based strategy game in which players will command a fleet and take turns firing shots at an opponent fleet with the goal being to sink all of the opponent's ships before they sink yours.
 
 ## Match Set Up
 Players will be required to choose the positioning and horizontal rotation of a set number of each of the X different ships listed below:
