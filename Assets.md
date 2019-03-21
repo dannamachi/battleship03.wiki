@@ -22,6 +22,7 @@
 - Setting images
 - Single player option image
 - Exit image - big red cross
+- Select Image for settings
 
 
 
