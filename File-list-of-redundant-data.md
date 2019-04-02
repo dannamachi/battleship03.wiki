@@ -4,4 +4,4 @@
 ### redundant.
 
 ## deploy_dir_button_[horiz/vert]
-### This is the same image of two buttons, they should be separated, or ### they're redundant.
+### This is the same image of two buttons, they should be separated, or they're redundant.
