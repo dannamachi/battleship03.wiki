@@ -1,7 +1,3 @@
-### Repo File List and Descriptions
-(code list and descriptions on separate page)
-
-Detailed File List for Battleship 03:
 Bin folder
 -	Debug folder
     o	Resources folder
@@ -182,7 +178,7 @@ Resources folder
     o	SwinGame.icns – SwinGame ICNS File
     o	SwinGame.ico – SwinGame icon
 -	Src folder
-    o	VISUAL BASIC SOURCE FILES
+    o	VISUAL BASIC SOURCE FILES - source files in separate page
 -	Battleship game screen.png – new game screen conceptualisation
 -	Battleship settings screen.png – new settings screen conceptualisation
 -	Battleship title screen-menu.png – new menu conceptualisation
