@@ -1,7 +1,10 @@
 # Easy code converters:
- http://converter.telerik.com/
+ http://converter.telerik.com/ .
+
  https://www.carlosag.net/tools/codetranslator/
+
  https://codeconverter.icsharpcode.net/
+
  https://stackoverflow.com/questions/25112982/how-convert-vb-project-to-c-sharp-project
 
 The most promising option is - https://github.com/icsharpcode/CodeConverter.
