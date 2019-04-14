@@ -114,9 +114,9 @@ Lib Folder
     o	Smpeg.dll – mpeg file library for win
     o	SwinGame.dll – swinGame library extension for win
     o	Zlib1.dll – library extension for win
--	Cygpath
--	SwinGame.dll – swinGame library
--	SwinGame.dll.mdb – Microsoft access database of dll
+-	Cygpath <br />
+-	SwinGame.dll – swinGame library<br />
+-	SwinGame.dll.mdb – Microsoft access database of dll<br />
 Resources folder
     o	Animations folder
         	Splash.txt – splash and explosion animation file
