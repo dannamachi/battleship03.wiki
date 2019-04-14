@@ -179,15 +179,15 @@ Resources folder
     o	SwinGame.ico – SwinGame icon
 -	Src folder
     o	VISUAL BASIC SOURCE FILES - source files in separate page
--	Battleship game screen.png – new game screen conceptualisation
--	Battleship settings screen.png – new settings screen conceptualisation
--	Battleship title screen-menu.png – new menu conceptualisation
--	Build.sh – the build shell script
--	Clean.sh – shell script to clean the build
--	Contributors.txt – list of contributors
--	Out.log – output details
--	README.md – readme file
--	Run.sh -  run shell script
--	Ship blue.png – new blue ship icon
--	Ship red – new red ship icon
+-	Battleship game screen.png – new game screen conceptualisation<br />
+-	Battleship settings screen.png – new settings screen conceptualisation<br />
+-	Battleship title screen-menu.png – new menu conceptualisation<br />
+-	Build.sh – the build shell script<br />
+-	Clean.sh – shell script to clean the build<br />
+-	Contributors.txt – list of contributors<br />
+-	Out.log – output details<br />
+-	README.md – readme file<br />
+-	Run.sh -  run shell script<br />
+-	Ship blue.png – new blue ship icon<br />
+-	Ship red – new red ship icon<br />
 
